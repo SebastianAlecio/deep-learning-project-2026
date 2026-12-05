@@ -112,7 +112,6 @@ La red generaliza a juegos que nunca vio: aprendió a reconocer sentimiento y no
 ├── 01_MLP.ipynb              # Perceptrón multicapa
 ├── 02_CNN.ipynb              # Red convolucional
 ├── 03_RNN.ipynb              # Red recurrente
-├── results/                  # Métricas finales en JSON
 ├── figuras/                  # Gráficas usadas en este README
 └── requirements.txt
 ```
