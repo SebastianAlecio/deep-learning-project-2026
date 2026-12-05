@@ -149,8 +149,8 @@ Los notebooks no se han probado en Google Colab y están preparados para ejecuta
 Requisitos: Python 3.12 y, muy recomendable, una GPU NVIDIA.
 
 ```bash
-git clone https://github.com/<tu-usuario>/<nombre-del-repositorio>.git
-cd <nombre-del-repositorio>
+git clone https://github.com/SebastianAlecio/deep-learning-project-2026.git
+cd deep-learning-project-2026
 
 python -m venv .venv
 .venv\Scripts\activate            # Windows
